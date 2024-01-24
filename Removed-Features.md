@@ -1,0 +1,1 @@
+Completly removed metrics things that reduce overral performances + that function is dead
