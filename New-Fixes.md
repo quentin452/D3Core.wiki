@@ -1,0 +1,1 @@
+Fix some times DevPerks take REALLY long time to load on modpack when the website is down by adding a timeout + making a thread for it
