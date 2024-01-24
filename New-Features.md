@@ -1,0 +1,1 @@
+Add a config to disable VoidRefunds to prevent https://github.com/quentin452/D3Core/issues/1 on modpacks
