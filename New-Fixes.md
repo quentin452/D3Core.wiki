@@ -1,1 +1,1 @@
-Fix some times DevPerks take REALLY long time to load on modpack when the website is down by adding a timeout + making a thread for it
+[Add a config to disable VoidRefunds to prevent](https://github.com/quentin452/D3Core/commit/b012141a1ae53fdc0cfeac755a842bbb2ea01fe7) https://github.com/quentin452/D3Core/issues/1 [on modpacks](https://github.com/quentin452/D3Core/commit/b012141a1ae53fdc0cfeac755a842bbb2ea01fe7)
